@@ -18,3 +18,22 @@ We work towards a vision where data and information empower communities to under
 Project 2: [Amsterdam House Price Prediction](https://www.kaggle.com/datasets/thomasnibb/amsterdam-house-price-prediction)
 
 The housing prices have been obtained from [Pararius.nl](https://www.pararius.nl/) as a snapshot in August 2021 (courtesy of [Pararius](https://www.pararius.nl/)). The original data provided features such as price, floor area and the number of rooms. The data has been further enhanced by utilizing the [Mapbox API](https://docs.mapbox.com/api/overview/) to obtain the coordinates of each listing.
+
+## Contents
+
+[An Environment Setup](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#an-environment-setup)
+[About Input Datasets in Projects 1-2](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#about-input-datasets)
+[Project 1: Interactive Data Analysis with ITables](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#interactive-data-analysis-with-itables)
+[Projects 1-2: Basic Statistical Data Analysis](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#basic-statistical-data-analysis)
+[Projects 1-2: Exploratory Data Analysis (EDA) & ML](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#exploratory-data-analysis-eda)
+[Project 1: SweetViz AutoEDA](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#sweetviz-autoeda)
+[Project 1: AutoViz AutoEDA](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#autoviz-autoeda)
+[Project 1: Geospatial EDA](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#plotly-geospatial-eda)
+[Project 1: NLP Wordcloud Images](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#nlp-wordcloud-images)
+[Project 1: ML Regression of Review Scores](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#ml-regression-of-review-scores)
+[Project 2: Tuned RF Regression of Prices](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#ml-house-price-prediction)
+[Conclusions](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#conclusions)
+[Explore More](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#explore-more)
+[References](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#references)
+[Embed Socials](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#embed-socials)
+[Infographics](https://newdigitals.org/2024/04/04/python-data-science-for-real-estate-reit-amsterdam-auto-eda-nlp-maps-ml/#infographics)
